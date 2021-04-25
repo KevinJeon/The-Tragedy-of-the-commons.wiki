@@ -32,4 +32,4 @@
 ## Statistics
 
 ## Timestamp
-Step count on the environment (0, 1, 2, 3...)
+Step count on current episode (0, 1, 2, 3...)
