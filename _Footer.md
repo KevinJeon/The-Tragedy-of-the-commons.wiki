@@ -1,2 +1,2 @@
 #### Maintainer
-- [In-chang Baek](https//github.com/bic4907)
+- [In-chang Baek](https://github.com/bic4907)
