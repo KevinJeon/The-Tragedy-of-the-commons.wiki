@@ -1,3 +1,12 @@
+# Example
+```
+env = TOCEnv(agents=agents_types,
+             map_size=(16, 16),
+             obs_type='rgb_array',
+             apple_color_ratio=0.5,
+             apple_spawn_ratio=0.1,
+            )
+```
 # Parameter
 ##### `agents`
 
