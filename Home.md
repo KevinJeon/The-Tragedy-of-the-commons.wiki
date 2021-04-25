@@ -1,1 +1,5 @@
-Welcome to the The-Tragedy-of-the-commons wiki!
+# Environment
+
+## Step
+### Information
+Visit [this page](./information)
