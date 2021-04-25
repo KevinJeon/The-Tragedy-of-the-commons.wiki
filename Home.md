@@ -1,4 +1,6 @@
 # Environment
+## Setting
+Visit [this page](./setting)
 
 ## Step
 ### Information
