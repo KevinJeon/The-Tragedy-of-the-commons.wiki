@@ -1,3 +1,4 @@
+# Example
 ```
 {
  ‘agents’: [
@@ -16,3 +17,18 @@
  ‘timestamp’: 12
 }
 ```
+## Agents
+`color` - Agent's color attribute  
+`direction` - Agent's heading  
+`eaten` - `None`, `blue`, `red`, Agent's eaten apple in latest step
+`position` - Agent's absolute path in the map
+`prev_action` - Agent's previous action in latest step
+`punished` - Wheather agent punished by someone
+`punishing` - Wheater agent used punish skill to someone
+
+## Map
+
+
+## Statistics
+
+## Timestamp
